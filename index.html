@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Raakha. Something worth showing up for. Coming soon.">
+  <meta property="og:title" content="Raakha — Coming soon">
+  <meta property="og:description" content="Something worth showing up for.">
+  <meta property="og:url" content="https://raakha.com/">
+  <title>Raakha — Coming Soon</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310110f'/%3E%3Cpath d='M18 48V16h15c10 0 15 5 15 13 0 6-3 10-9 12l10 7H37L25 37v11zm7-18h8c5 0 8-2 8-7s-3-7-8-7h-8z' fill='%23d4fb80'/%3E%3C/svg%3E">
+  <style>
+    :root { color-scheme: dark; --bg:#10110f; --fg:#f2f3ed; --muted:#a3a69c; --accent:#d4fb80; --line:rgba(240,245,228,.12); }
+    *,*::before,*::after { box-sizing:border-box; }
+    html { min-height:100%; }
+    body { margin:0; min-height:100vh; min-height:100svh; background:var(--bg); color:var(--fg); font-family:Inter, -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; -webkit-font-smoothing:antialiased; }
+    .shell { isolation:isolate; position:relative; overflow:hidden; min-height:100vh; min-height:100svh; display:grid; grid-template-rows:auto 1fr auto; padding:0 clamp(24px,5vw,80px); }
+    .shell::before { content:""; position:absolute; z-index:-2; inset:0; background:radial-gradient(ellipse at 80% 45%,rgba(160,205,88,.09),transparent 48%), radial-gradient(ellipse at 10% 90%,rgba(160,205,88,.035),transparent 40%); }
+    .shell::after { content:""; position:absolute; z-index:-1; inset:0; opacity:.25; pointer-events:none; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.96' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' opacity='.12' d='M0 0h180v180H0z'/%3E%3C/svg%3E"); }
+    header,footer { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    header { padding:30px 0; border-bottom:1px solid var(--line); }
+    .brand { text-decoration:none; color:var(--fg); font-size:23px; font-weight:850; letter-spacing:-1.5px; }
+    .brand span { color:var(--accent); }
+    .edition, .eyebrow, footer { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; text-transform:uppercase; letter-spacing:.14em; font-size:11px; }
+    .edition { color:var(--muted); }
+    main { position:relative; display:flex; align-items:center; min-height:520px; padding:90px 0; }
+    .content { position:relative; z-index:1; max-width:880px; }
+    .eyebrow { color:var(--accent); display:inline-flex; align-items:center; gap:10px; padding:9px 13px; border:1px solid rgba(212,251,128,.22); border-radius:100px; background:rgba(212,251,128,.035); }
+    .dot { width:7px; height:7px; border-radius:50%; background:var(--accent); box-shadow:0 0 16px rgba(212,251,128,.6); }
+    h1 { font-size:clamp(50px,8vw,124px); line-height:.99; letter-spacing:-.075em; font-weight:760; margin:32px 0 26px; text-wrap:balance; }
+    h1 em { font-style:normal; color:var(--accent); }
+    .description { font-size:clamp(15px,1.7vw,19px); line-height:1.7; color:var(--muted); max-width:440px; margin:0; }
+    .art { position:absolute; right:-8%; top:50%; transform:translateY(-50%); width:min(58vw,800px); aspect-ratio:1; pointer-events:none; opacity:.8; }
+    .art svg { display:block; width:100%; height:100%; }
+    .art .orbit { transform-origin:320px 320px; animation:rotate 80s linear infinite; }
+    @keyframes rotate { to { transform:rotate(360deg); } }
+    footer { color:var(--muted); padding:25px 0; border-top:1px solid var(--line); text-transform:none; letter-spacing:.045em; }
+    footer a { color:var(--muted); text-decoration:none; }
+    a:focus-visible { outline:2px solid var(--accent); outline-offset:5px; }
+    @media(max-width:700px) { header { padding:23px 0; } main { align-items:center; min-height:470px; padding:85px 0 100px; } h1 { font-size:clamp(48px,10.6vw,76px); } .art { width:108vw; right:-53vw; top:45%; opacity:.48; } footer { padding:22px 0; font-size:10px; } }
+    @media(max-width:350px) { .edition { display:none; } footer { flex-wrap:wrap; } }
+    @media(prefers-reduced-motion:reduce) { .art .orbit { animation:none; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="/" aria-label="Raakha home">raakha<span>.</span></a>
+      <span class="edition">Launching soon</span>
+    </header>
+    <main>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs><radialGradient id="glow"><stop stop-color="#d4fb80" stop-opacity=".11"/><stop offset="1" stop-color="#d4fb80" stop-opacity="0"/></radialGradient></defs>
+          <circle cx="320" cy="320" r="300" fill="url(#glow)"/>
+          <g stroke="#a9ce6b" stroke-opacity=".18">
+            <circle cx="320" cy="320" r="292" stroke-dasharray="1 9" stroke-linecap="round"/>
+            <circle cx="320" cy="320" r="264"/><circle cx="320" cy="320" r="225"/>
+            <circle cx="320" cy="320" r="180" stroke-dasharray="3 8"/><circle cx="320" cy="320" r="135"/>
+            <path d="M320 18v604M18 320h604" stroke-dasharray="2 10"/>
+          </g>
+          <g class="orbit"><circle cx="320" cy="320" r="264" stroke="#d4fb80" stroke-opacity=".55" stroke-dasharray="125 1534"/><circle cx="584" cy="320" r="4" fill="#d4fb80"/><circle cx="55" cy="320" r="3" fill="#d4fb80" fill-opacity=".4"/></g>
+          <path d="M320 234v172M234 320h172" stroke="#d4fb80" stroke-opacity=".24"/>
+          <circle cx="320" cy="320" r="7" fill="#d4fb80" fill-opacity=".65"/>
+        </svg>
+      </div>
+      <section class="content" aria-labelledby="headline">
+        <div class="eyebrow"><span class="dot" aria-hidden="true"></span> Coming soon</div>
+        <h1 id="headline">Something worth<br>showing up <em>for.</em></h1>
+        <p class="description">We're building something new. The beginning of something greater is just around the corner.</p>
+      </section>
+    </main>
+    <footer>
+      <span>&copy; <span id="year">2026</span> Raakha</span>
+      <a href="https://raakha.com/">raakha.com</a>
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
